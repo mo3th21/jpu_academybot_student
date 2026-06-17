@@ -1,0 +1,12 @@
+{
+  "name": "jpu-academybot-functions",
+  "version": "1.0.0",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.0.0",
+    "firebase-functions": "^4.0.0",
+    "axios": "^1.4.0"
+  }
+}

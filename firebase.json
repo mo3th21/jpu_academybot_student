@@ -1,0 +1,24 @@
+{
+	"flutter": {
+		"platforms": {
+			"android": {
+				"default": {
+					"projectId": "adb2-vme91g",
+					"appId": "1:445872062678:android:a46152de1a126b81944977",
+					"fileOutput": "android/app/google-services.json"
+				}
+			},
+			"dart": {
+				"lib/firebase_options.dart": {
+					"projectId": "jpuacademybot",
+					"configurations": {
+						"web": "1:520566813201:web:bffb02b211585b78ceb7b0"
+					}
+				}
+			}
+		}
+	},
+	"functions": {
+		"source": "functions"
+	}
+}
